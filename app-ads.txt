@@ -1,4 +1,4 @@
-bigo.sg,kp3jlokclr,DIRECT
+bigo.sg,vw947frayx,DIRECT
 adingenious.com, 70392, RESELLER
 start.io, 115550145, RESELLER
 rubiconproject.com, 27026, RESELLER, 0bfd66d529a55807
